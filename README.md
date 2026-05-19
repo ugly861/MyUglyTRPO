@@ -1,1 +1,1 @@
-# MyUglyTRPO
+Обновленный TRPO
